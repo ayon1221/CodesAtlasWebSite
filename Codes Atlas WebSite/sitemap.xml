@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset
+
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+
+
+<url>
+  <loc>https://codesatlas.com/</loc>
+  <lastmod>2025-06-06T13:06:16+00:00</lastmod>
+  <priority>1.00</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/about</loc>
+  <lastmod>2025-06-06T13:15:48+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/flutter_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/react</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/Sql_Service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/mongodb_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/AI_Service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/dotnet</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/php</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/wordpress_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/java</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/nextjs_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/nodejs_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/anjularjs_service</loc>
+  <lastmod>2025-06-06T11:39:20+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/html_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/figma_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/contact</loc>
+  <lastmod>2025-06-09T09:21:15+00:00</lastmod>
+  <priority>0.80</priority>
+  <changefreq>weekly</changefreq>
+</url>
+<url>
+  <loc>https://codesatlas.com/oracle_service</loc>
+  <lastmod>2025-06-06T11:39:18+00:00</lastmod>
+  <priority>0.64</priority>
+  <changefreq>weekly</changefreq>
+</url>
+</urlset>

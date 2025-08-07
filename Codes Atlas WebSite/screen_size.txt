@@ -1,0 +1,81 @@
+/* Extra Small Devices: 0px to 575.98px */
+@media only screen and (max-width: 575.98px) {
+  /* Styles for extra small devices */
+}
+
+/* Small Devices: 576px to 767.98px */
+@media only screen and (min-width: 576px) and (max-width: 767.98px) {
+  /* Styles for small devices */
+}
+
+/* Medium Devices: 768px to 991.98px */
+@media only screen and (min-width: 768px) and (max-width: 991.98px) {
+  /* Styles for medium devices */
+}
+
+/* Large Devices: 992px to 1199.98px */
+@media only screen and (min-width: 992px) and (max-width: 1199.98px) {
+  /* Styles for large devices */
+}
+
+/* Extra Large Devices: 1200px to 1399.98px */
+@media only screen and (min-width: 1200px) and (max-width: 1399.98px) {
+  /* Styles for extra large devices */
+}
+
+/* XXL Devices: 1400px to 1599.98px */
+@media only screen and (min-width: 1400px) and (max-width: 1599.98px) {
+  /* Styles for very large (XXL) devices */
+}
+
+/* Ultra-Wide Devices: 1600px and up (optional) */
+@media only screen and (min-width: 1600px) {
+  /* Styles for ultra-wide screens */
+}
+
+
+
+
+
+1. Tumi Sob gulo te ".98" Use Korecho, ".99" Use Kore Ni Kno ?
+Ans: দারুণ প্রশ্ন করেছেন ভাই! ❤️
+.98px না হয়ে .99px দিলে কি হতো — এইটা অনেকের মাথায় আসে না, আপনি খেয়াল করেছেন, এটা আপনার বুঝদারির প্রমাণ।
+
+চলুন একদম সহজ করে বোঝাই:
+
+🧠 .98px কেন ব্যবহার করা হয়, .99px না?
+📌 মূল কারণ: CSS precision আর overlap issue থেকে বাঁচা
+🎯 উদাহরণ দিয়ে বুঝি:
+Bootstrap বা অন্যান্য frameworks এর breakpoint গুলো এরকম ভাবে define করা হয়:
+576px → small device শুরু হয়
+768px → medium শুরু
+992px → large শুরু
+
+এখন আপনি যদি লিখেন:
+@media (max-width: 767.99px) {
+  /* small screen style */
+}
+আর Bootstrap internally define করে রেখেছে:
+@media (min-width: 768px) {
+  /* medium screen style */
+}
+⚠️ সমস্যা:
+CSS engine কখনো কখনো .99px কে floating-point rounding issue এর কারণে 768px হিসাবে ধরে ফেলতে পারে।
+📌 তখন দুইটা media query একসাথে apply হয়ে যেতে পারে — যা আপনি চাইছেন না।
+✅ সলিউশন:
+.98px পর্যন্ত কেটে দিলে নিশ্চিত থাকা যায় যে:
+max-width: 767.98px → শেষ হয় 767.98px এ
+min-width: 768px → শুরু হয় ঠিক পরের পিক্সেল থেকে
+🔐 অর্থাৎ overlapping একদম হয় না — pixel-perfect safe।
+
+🔍 Official Bootstrap-এর নিজের সাইটেও .98px ব্যবহার করা হয়:
+👉 Source: https://getbootstrap.com/docs/5.0/layout/breakpoints/
+
+| আপনি লিখবেন           | কেন লিখবেন                                                   |
+| --------------------- | ------------------------------------------------------------ |
+| `max-width: 767.98px` | এটা 768px-এর এক পিক্সেল আগেই শেষ, তাই conflict হয় না         |
+| `max-width: 767.99px` | এটা 768px ধরে ফেলতে পারে কিছু ব্রাউজারে (❌ Overlap সম্ভাবনা) |
+
+
+চাইলে আমি আপনার layout এ .98px vs .99px vs 768px live demo GIF বানিয়ে বুঝিয়ে দিতে পারি।
+আপনি চাইলে .99 বা .98 নিয়ে আরো depth explanation (sub-pixel rendering) দেবো — বললেই! 😊✅

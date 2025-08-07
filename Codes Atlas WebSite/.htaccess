@@ -1,0 +1,17 @@
+RewriteEngine On
+
+# ✅ Redirect www to non-www (all pages)
+RewriteCond %{HTTP_HOST} ^www\.codesatlas\.com$ [NC]
+RewriteRule ^(.*)$ https://codesatlas.com/$1 [R=301,L]
+
+# ✅ Redirect index.html (home page) to root /
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/index\.html [NC]
+RewriteRule ^index\.html$ https://codesatlas.com/ [R=301,L]
+
+# ✅ Support extensionless URLs for .php
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^/]+)/?$ $1.php [L]
+
+# ✅ Support extensionless URLs for .html
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
