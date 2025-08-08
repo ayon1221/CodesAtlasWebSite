@@ -584,6 +584,7 @@ html {
 }
 
 .item_feature_index_page {
+  width: 150px;
   border: 2px solid #2b747c;
   padding: 20px;
   border-radius: 12px;
@@ -3246,11 +3247,19 @@ dd:hover {
   padding: 30px 24px;
   display: flex;
   flex-direction: column;
+  justify-content: space-around;
+  /* align-items:center; */
   flex: 1 1 30%;
   transition: all 0.3s ease;
   text-align: left;
-  height: 340px;
-  margin-top: 25px;
+  /* height: 340px; */
+  /* height: 364px; */
+  height: 100%;
+  /* margin-top: 25px; */
+}
+
+.our_app_service_card_only_space_div_Mobile_App_Development{
+  height: 25px;
 }
 
 .our_app_service_card_Mobile_App_Development:hover {
@@ -3433,21 +3442,194 @@ dd:hover {
 /* Extra Small Devices: 0px to 575.98px */
 @media only screen and (max-width: 575.98px) {
   /* Styles for extra small devices */
+  .service_header_MobileAppDevelopment{
+    padding: 20px 20px 20px 20px;
+  }
+  .service_header_tagline_MobileAppDevelopment{
+    padding-top: 20px;
+  }
+  .service_header_title_MobileAppDevelopment{
+    font-size: 35px;
+  }
+  .our_app_service_outer_div_Mobile_App_Development{
+    padding: 20px 20px 20px 20px;
+  }
+  .our_app_service_heading_Mobile_App_Development{
+    font-size: 35px;
+  }
+  .accordion .item .item-header h2 button.btn.btn-link{
+    line-height: 1.2!important;
+  }
+  .our_app_service_card_Mobile_App_Development{
+    height: auto;
+  }
+  .our_app_service_card_only_margin_Mobile_App_Development{
+    margin-top: 20px;
+    /* margin-bottom: 20px; */
+  }
+  .ready_to_build_left_image_Mobile_App_Development{
+    border-radius: 20px;
+  }
+  .ready_to_build_left_image_div_Mobile_App_Development{
+    margin-bottom: 20px;
+  }
+  .ready_to_build_right_div_Mobile_App_Development{
+    border-radius: 20px;
+    text-align: center;
+  }
+  .service_header_button_MobileAppDevelopment{
+    font-weight: normal;
+  }
+  .description_and_image_nested_left_div_Mobile_App_Development{
+    padding: 0px;
+  }
+  .description_and_image_nested_div_for_responsive_Mobile_App_Development{
+    margin-bottom: 50px;
+  }
+  .description_and_image_nested_left_even_div_Mobile_App_Development{
+    padding: 0px;
+  }
 }
 
 /* Small Devices: 576px to 767.98px */
 @media only screen and (min-width: 576px) and (max-width: 767.98px) {
   /* Styles for small devices */
+  .service_header_image_outer_div_MobileAppDevelopment{
+    width:550px;
+    margin: auto;
+  }
+  .responsive_image_MobileAppDevelopment{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+  .service_header_tagline_MobileAppDevelopment{
+    padding-top: 20px;
+  }
+  .service_header_title_MobileAppDevelopment{
+    font-size: 35px;
+  }
+  .our_app_service_heading_Mobile_App_Development{
+    font-size: 35px;
+  }
+  .our_app_service_card_only_margin_Mobile_App_Development{
+    margin-top: 20px;
+  }
+  .ready_to_build_left_image_Mobile_App_Development{
+    border-radius: 20px;
+  }
+  .ready_to_build_right_div_Mobile_App_Development {
+    border-radius: 20px;
+    margin-top: 20px;
+    text-align: center;
+  }
+  .description_and_image_nested_left_div_Mobile_App_Development{
+    padding: 0px;
+  }
+  .description_and_image_nested_div_for_responsive_Mobile_App_Development{
+    margin-bottom: 50px;
+  }
+  .description_and_image_nested_left_even_div_Mobile_App_Development{
+    padding: 0px;
+  }
 }
 
 /* Medium Devices: 768px to 991.98px */
 @media only screen and (min-width: 768px) and (max-width: 991.98px) {
   /* Styles for medium devices */
+  .service_header_image_outer_div_MobileAppDevelopment {
+    width: 650px;
+    margin: auto;
+  }
+  .responsive_image_MobileAppDevelopment {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+  .service_header_tagline_MobileAppDevelopment {
+    padding-top: 20px;
+  }
+  .service_header_title_MobileAppDevelopment {
+    font-size: 35px;
+  }
+  .our_app_service_heading_Mobile_App_Development {
+    font-size: 35px;
+  }
+  .our_app_service_card_responsive_margin_Mobile_App_Development{
+    margin-top: 20px;
+  }
+  .what_is_trending_outer_div_Mobile_App_Development{
+    padding: 50px 20px 80px 20px;
+  }
+  .ready_to_build_outer_div_Mobile_App_Development{
+    padding: 120px 20px 80px 20px;
+  }
+  .ready_to_build_left_image_div_Mobile_App_Development{
+    width: 500px;
+    margin: auto;
+  }
+  .ready_to_build_left_image_Mobile_App_Development{
+    border-radius: 20px;
+  }
+  .ready_to_build_right_div_Mobile_App_Development {
+    border-radius: 20px;
+    margin-top: 20px;
+    text-align: center;
+  }
+  .description_and_image_nested_div_for_responsive_Mobile_App_Development {
+    margin-bottom: 50px;
+  }
+  .footer_bottom_section_address_main_telephone_outer_div_index_page{
+    margin-top: 20px;
+  }
+  .footer_header_useful_link_instragram_newsletter_index_page{
+    text-align: left;
+  }
 }
 
 /* Large Devices: 992px to 1199.98px */
 @media only screen and (min-width: 992px) and (max-width: 1199.98px) {
   /* Styles for large devices */
+  .service_header_title_MobileAppDevelopment {
+    font-size: 38px;
+  }
+  .service_header_image_outer_div_MobileAppDevelopment{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+  .our_app_service_card_responsive_margin_Mobile_App_Development{
+    margin-top: 20px;
+  }
+  .ready_to_build_outer_div_Mobile_App_Development{
+    padding: 100px 20px 80px 20px;
+  }
+  .ready_to_build_left_image_div_Mobile_App_Development{
+    width: 600px;
+    margin: auto;
+  }
+  .ready_to_build_left_image_Mobile_App_Development{
+    border-radius: 20px;
+  }
+  .ready_to_build_right_div_Mobile_App_Development{
+    width: 600px;
+    margin: auto;
+    border-radius: 20px;
+    margin-top: 20px;
+  }
+  .description_and_image_nested_div_for_responsive_Mobile_App_Development{
+    margin-bottom: 50px;
+  }
+  .footer_header_useful_link_instragram_newsletter_index_page{
+    text-align: left;
+  }
+  .footer_bottom_address_and_text_part_index_page{
+    padding-left: 0px;
+  }
 }
 
 /* Extra Large Devices: 1200px to 1399.98px */
@@ -3461,7 +3643,7 @@ dd:hover {
 }
 
 /* Ultra-Wide Devices: 1600px and up (optional) */
-@media only screen and (min-width: 1600px) {
+@media only screen and (min-width: 1600px) and  (max-width: 10599.98px){
   /* Styles for ultra-wide screens */
 }
 
