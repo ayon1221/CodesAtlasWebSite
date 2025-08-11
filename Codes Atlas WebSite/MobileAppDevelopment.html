@@ -433,146 +433,101 @@
                                 >Home</a
                               >
                             </li>
-                            <li class="top_nav_menu_li_tag_index_page nav-item">
-                              <a
-                                href="#"
-                                class="top_nav_menu_anchar_tag_index_page"
-                                >Services</a
-                              >
+                            <style>
+                            /* Parent LI should be relative */
+                            .top_nav_menu_li_tag_index_page {
+                              position: relative;
+                            }
 
-                              <div class="container custom-submenu">
-                                <div class="row submenu-container">
-                                  <div class="col-lg-6">
-                                    <div>
-                                      <div class="submenu-column">
-                                        <h4>Mobile Development</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/flutter_service"
-                                              >Flutter</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/react"
-                                              >React Native</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                      <div class="submenu-column">
-                                        <h4>Database</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/Sql_Service"
-                                              >SQL</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/oracle_service"
-                                              >Oracle</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/mongodb_service"
-                                              >MongoDB</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                      <div class="submenu-column">
-                                        <h4>AI</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/AI_Service"
-                                              >Artificial Intelligence</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div class="col-lg-6">
-                                    <div>
-                                      <div class="submenu-column">
-                                        <h4>Web Development</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/dotnet"
-                                              >.NET & .NET Core</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a href="https://codesatlas.com/php"
-                                              >PHP</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/wordpress_service"
-                                              >Word Press</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/java"
-                                              >Java</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/react"
-                                              >React Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/nextjs_service"
-                                              >Next Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/nodejs_service"
-                                              >Node Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/anjularjs_service"
-                                              >Angular Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/html_service"
-                                              >HTML Developer</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                      <div class="submenu-column">
-                                        <h4>Design</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/figma_service"
-                                              >Figma</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
+                            /* Dropdown default style */
+                            .custom-dropdown {
+                              display: none;
+                              position: absolute;
+                              top: 100%;
+                              left: 0;
+                              background-color: #fff;
+                              border-radius: 0 0 6px 6px;
+                              box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+                              min-width: 200px;
+                              opacity: 0;
+                              transform: translateY(-10px);
+                              transition: all 0.3s ease;
+                              z-index: 1000;
+                            }
+
+                            /* Show dropdown on hover with animation */
+                            .top_nav_menu_li_tag_index_page:hover
+                              .custom-dropdown {
+                              display: block;
+                              opacity: 1;
+                              transform: translateY(0);
+                            }
+
+                            /* Dropdown item default style */
+                            .custom-dropdown-item {
+                              display: block;
+                              padding: 10px 20px;
+                              color: #000;
+                              background-color: #fff;
+                              text-decoration: none;
+                              transition: background 0.3s ease, color 0.3s ease;
+                            }
+
+                            /* Gradient on hover (left to right) */
+                            .custom-dropdown-item:hover {
+                              background: linear-gradient(
+                                to right,
+                                #2d9e53,
+                                #2a5699
+                              );
+                              color: #fff;
+                            }
+
+                            /* Optional: arrow indicator color */
+                            .top_nav_menu_anchar_tag_index_page::after {
+                              color: #000;
+                            }
+                          </style>
+
+                          <li class="top_nav_menu_li_tag_index_page nav-item">
+                            <a
+                              href="#"
+                              class="top_nav_menu_anchar_tag_index_page"
+                              >Services</a
+                            >
+                            <!-- 🔽 Dropdown Menu -->
+                            <ul class="dropdown-menu custom-dropdown">
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/MobileAppDevelopment"
+                                  >App Development</a
+                                >
+                              </li>
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/CurstomWebSiteDevelopment"
+                                  >Website Development</a
+                                >
+                              </li>
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/figma_service"
+                                  >Design</a
+                                >
+                              </li>
+                              <!-- <li><a class="dropdown-item custom-dropdown-item" href="#">Database</a></li> -->
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/AI_Service"
+                                  >AI</a
+                                >
+                              </li>
+                            </ul>
+                          </li>
                             <li class="top_nav_menu_li_tag_index_page">
                               <a
                                 href="#"
@@ -727,8 +682,9 @@
             <div class="row">
               <div class="col-12 col-md-12 col-lg-6 col-xl-6 p-0">
                 <div class="service_header_image_outer_div_MobileAppDevelopment" data-aos="flip-left">
+                  <!-- image/MobileService/mobile-app-developmente.webp -->
                   <img
-                    src="image/MobileService/mobile-app-developmente.webp"
+                    src="image/MobileAppDevelopmentBannerImage.jpg"
                     alt="Professional Mobile App Development services for Android and iOS"
                     title="Expert Mobile App Development by Codes Atlas"
                     loading="eager"
@@ -1360,8 +1316,9 @@
               <div class="col-12 col-md-12 col-lg-12 col-xl-6 p-0" data-aos="zoom-in"> <!-- col-3 p-0 -->
                 <!-- col-12 col-md-6 col-lg-6 col-xl-6 p-0 -->
                 <div class="ready_to_build_left_image_div_Mobile_App_Development">
+                  <!-- image/MobileService/mobile-app-developmente.webp -->
                   <img
-                  src="image/MobileService/mobile-app-developmente.webp"
+                  src="image/CreateCustomMobileApplication.png"
                   loading="lazy"
                   decoding="async"
                   alt="Ready to Build Your Custom Mobile App?"
@@ -1439,8 +1396,9 @@
                     </div>
                     <div class="col-12 col-md-12 col-lg-12 col-xl-6 p-0 order-1 order-xl-2" data-aos="zoom-in">
                       <div class="description_and_image_nested_div_for_responsive_Mobile_App_Development">
+                        <!-- image/saas_MobileApplicationDevelopment.jpg -->
                         <img
-                          src="image/saas_MobileApplicationDevelopment.jpg"
+                          src="image/CaseStydyMobilePhoneApplication.png"
                           alt="Advanced SaaS Payment Scheduling Platform"
                           title="Advanced SaaS Payment Scheduling Platform Image"
                           loading="lazy"
@@ -1457,8 +1415,9 @@
                   <div class="row">
                     <div class="col-12 col-md-12 col-lg-12 col-xl-6 p-0" data-aos="zoom-in">
                       <div class="description_and_image_nested_div_for_responsive_Mobile_App_Development">
+                        <!-- image/saas_MobileApplicationDevelopment.jpg -->
                         <img
-                          src="image/saas_MobileApplicationDevelopment.jpg"
+                          src="image/TransformingHealthcareWithAnAllInOneDigitalManagementPlatform.jpg"
                           alt="Advanced SaaS Payment Scheduling Platform"
                           title="Advanced SaaS Payment Scheduling Platform Image"
                           loading="lazy"
@@ -1673,7 +1632,8 @@
                     </a>
                   </div>
                   <div class="col-4">
-                    <img
+                    <a href="https://codesatlas.com/ProgressiveWebApplication">
+                      <img
                       src="image/Progressive_Web_Application.png"
                       data-aos="zoom-in"
                       alt="Progressive Web Application Image"
@@ -1681,6 +1641,7 @@
                       decoding="async"
                       title="Progressive Web Application Image"
                     />
+                    </a>
                   </div>
                 </div>
               </div>
@@ -2117,7 +2078,7 @@
         <div class="footer_container_copyright_outer_padding_div_index_page">
           <div class="container">
             <div class="row">
-              <div class="col-12 col-md-6 col-lg-6 col-xl-6 p-0"> 
+              <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 p-0"> 
                 <div>
                   <p
                     class="footer_section_copyright_section_footer_bottom_para_1_index_page"
@@ -2126,7 +2087,7 @@
                   </p>
                 </div>
               </div>
-              <div class="col-12 col-md-6 col-lg-6 col-xl-6 p-0">
+              <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 p-0">
                 <div>
                   <p
                     class="footer_section_copyright_section_footer_bottom_para_2_index_page"

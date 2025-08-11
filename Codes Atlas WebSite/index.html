@@ -658,12 +658,13 @@
                               >Home</a
                             >
                           </li>
+
                           <style>
                             /* Parent LI should be relative */
                             .top_nav_menu_li_tag_index_page {
                               position: relative;
                             }
-                          
+
                             /* Dropdown default style */
                             .custom-dropdown {
                               display: none;
@@ -679,14 +680,15 @@
                               transition: all 0.3s ease;
                               z-index: 1000;
                             }
-                          
+
                             /* Show dropdown on hover with animation */
-                            .top_nav_menu_li_tag_index_page:hover .custom-dropdown {
+                            .top_nav_menu_li_tag_index_page:hover
+                              .custom-dropdown {
                               display: block;
                               opacity: 1;
                               transform: translateY(0);
                             }
-                          
+
                             /* Dropdown item default style */
                             .custom-dropdown-item {
                               display: block;
@@ -696,24 +698,23 @@
                               text-decoration: none;
                               transition: background 0.3s ease, color 0.3s ease;
                             }
-                          
+
                             /* Gradient on hover (left to right) */
                             .custom-dropdown-item:hover {
-                              background: linear-gradient(to right, #2D9E53, #2A5699);
+                              background: linear-gradient(
+                                to right,
+                                #2d9e53,
+                                #2a5699
+                              );
                               color: #fff;
                             }
-                          
+
                             /* Optional: arrow indicator color */
                             .top_nav_menu_anchar_tag_index_page::after {
                               color: #000;
                             }
                           </style>
-                          
-                          
-                          
-                          
-                          
-                          
+
                           <li class="top_nav_menu_li_tag_index_page nav-item">
                             <a
                               href="#"
@@ -721,16 +722,39 @@
                               >Services</a
                             >
                             <!-- 🔽 Dropdown Menu -->
-  <ul class="dropdown-menu custom-dropdown">
-    <li><a class="dropdown-item custom-dropdown-item" href="#">App Development</a></li>
-    <li><a class="dropdown-item custom-dropdown-item" href="#">Website Development</a></li>
-    <li><a class="dropdown-item custom-dropdown-item" href="#">Design</a></li>
-    <li><a class="dropdown-item custom-dropdown-item" href="#">Database</a></li>
-    <li><a class="dropdown-item custom-dropdown-item" href="#">AI</a></li>
-  </ul>
-
-                           
+                            <ul class="dropdown-menu custom-dropdown">
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/MobileAppDevelopment"
+                                  >App Development</a
+                                >
+                              </li>
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/CurstomWebSiteDevelopment"
+                                  >Website Development</a
+                                >
+                              </li>
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/figma_service"
+                                  >Design</a
+                                >
+                              </li>
+                              <!-- <li><a class="dropdown-item custom-dropdown-item" href="#">Database</a></li> -->
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/AI_Service"
+                                  >AI</a
+                                >
+                              </li>
+                            </ul>
                           </li>
+
                           <li class="top_nav_menu_li_tag_index_page">
                             <a
                               href="https://codesatlas.com/portfolio"
@@ -1259,8 +1283,8 @@
                   <img src="image/PS_Group.jpg" alt="Front Transparent Image" />
                 </div>
                 <div class="Card1-side Card1-back">
-                  <h1>Explore More</h1>
-                  <p>Click to Discover</p>
+                  <!-- <h1>Explore More</h1>
+                  <p>Click to Discover</p> -->
                 </div>
               </div>
             </div>
@@ -1275,8 +1299,8 @@
                   />
                 </div>
                 <div class="Card1-side Card1-back">
-                  <h1>Explore More</h1>
-                  <p>Click to Discover</p>
+                  <!-- <h1>Explore More</h1>
+                  <p>Click to Discover</p> -->
                 </div>
               </div>
             </div>
@@ -1291,8 +1315,8 @@
                   />
                 </div>
                 <div class="Card1-side Card1-back">
-                  <h1>Explore More</h1>
-                  <p>Click to Discover</p>
+                  <!-- <h1>Explore More</h1>
+                  <p>Click to Discover</p> -->
                 </div>
               </div>
             </div>
@@ -1307,8 +1331,8 @@
                   />
                 </div>
                 <div class="Card1-side Card1-back">
-                  <h1>Explore More</h1>
-                  <p>Click to Discover</p>
+                  <!-- <h1>Explore More</h1>
+                  <p>Click to Discover</p> -->
                 </div>
               </div>
             </div>
@@ -2517,7 +2541,7 @@
       <div class="footer_container_copyright_outer_padding_div_index_page">
         <div class="container">
           <div class="row">
-            <div class="col-lg-6">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 p-0">
               <div>
                 <p
                   class="footer_section_copyright_section_footer_bottom_para_1_index_page"
@@ -2526,7 +2550,7 @@
                 </p>
               </div>
             </div>
-            <div class="col-lg-6">
+            <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 p-0">
               <div>
                 <p
                   class="footer_section_copyright_section_footer_bottom_para_2_index_page"
@@ -2581,22 +2605,20 @@
                   <div class="accordion-body">
                     <ul class="submenu">
                       <li>
-                        <a href="https://codesatlas.com/react"
+                        <a href="https://codesatlas.com/MobileAppDevelopment"
                           >App Development</a
                         >
                       </li>
                       <li>
-                        <a href="https://codesatlas.com/react"
+                        <a
+                          href="https://codesatlas.com/CurstomWebSiteDevelopment"
                           >Web Site Development</a
                         >
                       </li>
                       <li>
-                        <a href="https://codesatlas.com/dotnet"
-                          >Desktop Application</a
+                        <a href="https://codesatlas.com/figma_service"
+                          >Design</a
                         >
-                      </li>
-                      <li>
-                        <a href="https://codesatlas.com/figma_service">UI UX</a>
                       </li>
                       <li>
                         <a href="https://codesatlas.com/AI_Service">AI</a>

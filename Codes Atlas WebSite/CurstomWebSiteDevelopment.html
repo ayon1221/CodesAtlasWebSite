@@ -433,146 +433,101 @@
                                 >Home</a
                               >
                             </li>
-                            <li class="top_nav_menu_li_tag_index_page nav-item">
-                              <a
-                                href="#"
-                                class="top_nav_menu_anchar_tag_index_page"
-                                >Services</a
-                              >
+                            <style>
+                            /* Parent LI should be relative */
+                            .top_nav_menu_li_tag_index_page {
+                              position: relative;
+                            }
 
-                              <div class="container custom-submenu">
-                                <div class="row submenu-container">
-                                  <div class="col-lg-6">
-                                    <div>
-                                      <div class="submenu-column">
-                                        <h4>Mobile Development</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/flutter_service"
-                                              >Flutter</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/react"
-                                              >React Native</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                      <div class="submenu-column">
-                                        <h4>Database</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/Sql_Service"
-                                              >SQL</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/oracle_service"
-                                              >Oracle</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/mongodb_service"
-                                              >MongoDB</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                      <div class="submenu-column">
-                                        <h4>AI</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/AI_Service"
-                                              >Artificial Intelligence</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div class="col-lg-6">
-                                    <div>
-                                      <div class="submenu-column">
-                                        <h4>Web Development</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/dotnet"
-                                              >.NET & .NET Core</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a href="https://codesatlas.com/php"
-                                              >PHP</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/wordpress_service"
-                                              >Word Press</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/java"
-                                              >Java</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/react"
-                                              >React Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/nextjs_service"
-                                              >Next Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/nodejs_service"
-                                              >Node Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/anjularjs_service"
-                                              >Angular Js</a
-                                            >
-                                          </li>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/html_service"
-                                              >HTML Developer</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                      <div class="submenu-column">
-                                        <h4>Design</h4>
-                                        <ul>
-                                          <li>
-                                            <a
-                                              href="https://codesatlas.com/figma_service"
-                                              >Figma</a
-                                            >
-                                          </li>
-                                        </ul>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
+                            /* Dropdown default style */
+                            .custom-dropdown {
+                              display: none;
+                              position: absolute;
+                              top: 100%;
+                              left: 0;
+                              background-color: #fff;
+                              border-radius: 0 0 6px 6px;
+                              box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+                              min-width: 200px;
+                              opacity: 0;
+                              transform: translateY(-10px);
+                              transition: all 0.3s ease;
+                              z-index: 1000;
+                            }
+
+                            /* Show dropdown on hover with animation */
+                            .top_nav_menu_li_tag_index_page:hover
+                              .custom-dropdown {
+                              display: block;
+                              opacity: 1;
+                              transform: translateY(0);
+                            }
+
+                            /* Dropdown item default style */
+                            .custom-dropdown-item {
+                              display: block;
+                              padding: 10px 20px;
+                              color: #000;
+                              background-color: #fff;
+                              text-decoration: none;
+                              transition: background 0.3s ease, color 0.3s ease;
+                            }
+
+                            /* Gradient on hover (left to right) */
+                            .custom-dropdown-item:hover {
+                              background: linear-gradient(
+                                to right,
+                                #2d9e53,
+                                #2a5699
+                              );
+                              color: #fff;
+                            }
+
+                            /* Optional: arrow indicator color */
+                            .top_nav_menu_anchar_tag_index_page::after {
+                              color: #000;
+                            }
+                          </style>
+
+                          <li class="top_nav_menu_li_tag_index_page nav-item">
+                            <a
+                              href="#"
+                              class="top_nav_menu_anchar_tag_index_page"
+                              >Services</a
+                            >
+                            <!-- 🔽 Dropdown Menu -->
+                            <ul class="dropdown-menu custom-dropdown">
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/MobileAppDevelopment"
+                                  >App Development</a
+                                >
+                              </li>
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/CurstomWebSiteDevelopment"
+                                  >Website Development</a
+                                >
+                              </li>
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/figma_service"
+                                  >Design</a
+                                >
+                              </li>
+                              <!-- <li><a class="dropdown-item custom-dropdown-item" href="#">Database</a></li> -->
+                              <li>
+                                <a
+                                  class="dropdown-item custom-dropdown-item"
+                                  href="https://codesatlas.com/AI_Service"
+                                  >AI</a
+                                >
+                              </li>
+                            </ul>
+                          </li>
                             <li class="top_nav_menu_li_tag_index_page">
                               <a
                                 href="#"
@@ -745,18 +700,18 @@
                   <!-- 🔸 Subtitle as semantic support -->
                   <p class="service_header_tagline_MobileAppDevelopment">
                     <!-- INNOVATION IN EVERY SWIPE & TAP -->
-                    Custom-Built for Performance, Flexibility, and Scale
+                    Custom Web Applications Built for High Performance, Flexibility, and Scalability.
                   </p>
 
                   <!-- 🔹 Main Heading with ID for accessibility -->
                   <h1 class="service_header_title_MobileAppDevelopment">
                     <!-- Custom Mobile App Development Services -->
-                    Custom Web Development Services
+                    Custom Web Application Development Services.
                   </h1>
 
                   <!-- 🔸 Description with keyword-rich, structured text -->
                   <p class="service_header_description_1_MobileAppDevelopment">
-                    At <strong>Codes Atlas</strong>, we don’t do templates. We build custom websites and web applications from the ground up—crafted to your unique business goals, technology stack, and future growth plans.
+                    At <strong>Codes Atlas</strong>, we don’t use templates. We build custom web applications from the ground up—tailored to your business goals, technology stack, and long-term growth strategy.
                   </p>
                   <p class="service_header_description_2_MobileAppDevelopment">
                     <!-- Whether you're launching a startup MVP or modernizing
@@ -766,7 +721,7 @@
                     across <strong>iOS</strong>, <strong>Android</strong>, and
                     cross-platform ecosystems. -->
 
-                    Whether you're a startup seeking a fast, responsive MVP or an enterprise brand needing robust integrations, we are the custom web development company that delivers high-performing, scalable solutions across industries.
+                    From fast, responsive MVPs for startups to enterprise-grade custom web applications with advanced integrations, we create high-performance, scalable solutions that work across industries.
                   </p>
 
                   <!-- 🔻 SEO-Friendly CTA Button -->
@@ -797,14 +752,14 @@
                 >
                   <p class="our_app_service_tagline_Mobile_App_Development">
                     <!-- Our Mobile App Development Services -->
-                    Our Web Development Services
+                    Our Custom Web Application Development Services.
                   </p>
                   <h2 class="our_app_service_heading_Mobile_App_Development">
                     <!-- Our Mobile App Development Services -->
-                    What We Offer in Custom Web Development
+                    Our Full Range of Custom Web Application Development Solutions.
                   </h2>
                   <p class="our_app_service_description_Mobile_App_Development">
-                    From core infrastructure to advanced digital experiences, our web development services are designed to deliver functionality, speed, and flexibility tailored to your needs. Explore our capabilities below:
+                    Whether it’s building core infrastructure or crafting advanced digital experiences, our custom web application development solutions are designed for speed, functionality, and adaptability—tailored to your business goals. Explore our capabilities below:
                   </p>
                 </div>
               </div>
@@ -830,9 +785,9 @@
                       class="fa-solid fa-mobile our_app_service_icon_Mobile_App_Development"
                     ></i>
                   </div>
-                  <h3>Custom Website Design & Development</h3>
+                  <h3>Custom Web Application Design & Development.</h3>
                   <p>
-                    We create visually striking, SEO-optimized websites that reflect your brand and offer seamless user experiences across devices and screen sizes.
+                    Our custom web applications combine visually striking design with SEO optimization, ensuring your brand stands out while providing seamless, responsive experiences on every device.
                   </p>
                 </div>
               </div>
@@ -855,9 +810,9 @@
                       class="fa-solid fa-mobile-button our_app_service_icon_Mobile_App_Development"
                     ></i>
                   </div>
-                  <h3>Web Application Development</h3>
+                  <h3>Custom Web Application Development.</h3>
                   <p>
-                    From SaaS tools to customer portals and internal dashboards, we build robust, scalable web applications tailored to your workflows and user base.
+                    We develop custom web applications—from SaaS tools and customer portals to internal dashboards—built for scalability, performance, and seamless alignment with your workflows and user requirements.
                   </p>
                   </div>
                 </div>
@@ -881,9 +836,9 @@
                       class="fa-solid fa-mobile-retro our_app_service_icon_Mobile_App_Development"
                     ></i>
                   </div>
-                  <h3>Full-Stack Development</h3>
+                  <h3>Full-Stack Custom Web Application Development.</h3>
                   <p>
-                    Our developers use modern front-end and back-end technologies like React, Vue, Node.js, Laravel, and Python to power secure and efficient web platforms.
+                    We leverage cutting-edge front-end and back-end technologies—including React, Vue, Node.js, Laravel, and Python—to deliver secure, efficient, and scalable custom web applications.
                   </p>
                 </div>
                 </div>
@@ -907,9 +862,9 @@
                       class="fa-solid fa-mobile-screen our_app_service_icon_Mobile_App_Development"
                     ></i>
                   </div>
-                  <h3>Headless CMS & API Integration</h3>
+                  <h3>Headless CMS and API Integration for Custom Web Applications.</h3>
                   <p>
-                    Using platforms like Strapi or Contentful, we enable omnichannel content delivery with flexible APIs that connect seamlessly to CRMs, ERPs, and more.
+                    We leverage platforms such as Strapi and Contentful to develop custom web applications with omnichannel content delivery, flexible APIs, and seamless integration with CRMs, ERPs, and enterprise tools.
                   </p>
                 </div>
                 </div>
@@ -938,9 +893,9 @@
                       class="fa-solid fa-mobile our_app_service_icon_Mobile_App_Development"
                     ></i>
                   </div>
-                  <h3>eCommerce Web Development</h3>
+                  <h3>Custom eCommerce Web Application Development</h3>
                   <p>
-                    We develop fully custom eCommerce platforms with inventory management, personalized shopping experiences, and payment gateway integrations.
+                    Our team develops scalable, custom eCommerce web applications featuring advanced inventory management, personalized shopping experiences, and seamless payment gateway integrations.
                   </p>
                 </div>
               </div>
@@ -1155,7 +1110,18 @@
                   data-parent="#accordionExample"
                 >
                   <div class="t-p">
-                    Readable content plays a crucial role in keeping users engaged with a webpage. Instead of relying on repetitive placeholder phrases, using well-structured, natural-looking text enhances the overall design and user experience. Many modern web and publishing tools include sample content to showcase layouts, and over time, various versions have been adapted for different creative purposes — from design mockups to demonstration templates
+                    Artificial Intelligence is reshaping how users interact with websites and digital platforms. DreamzTech brings advanced AI capabilities to web development—enhancing usability, engagement, and automation through smart features embedded into the user experience.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>Conversational AI Chatbots:</strong>Powered by GPT and NLP, our bots handle queries, bookings, and support tasks in real time.</li>
+                        <li><strong>Content Personalization Engines:</strong>Deliver tailored web content and product suggestions based on user behavior and context.</li>
+                        <li><strong>AI Search & Recommendations :</strong>Smart search results, dynamic filters, and predictive recommendations powered by machine learning.</li>
+                      </ul >
+                    </div>
+                    <strong><em><u>Sentiment Analysis & Feedback Loops:</u></em></strong>Extract insights from customer reviews or interactions to improve UX and engagement.
+From GPT-based chatbots to smart content delivery and automated UX personalization, we bring AI to the front lines of web development.
                   </div>
                 </div>
               </div>
@@ -1170,7 +1136,7 @@
                       aria-expanded="false"
                       aria-controls="collapseTwo"
                     >
-                      2. Predictive Analytics and Data Integration Solutions
+                      2. Cloud-Native Infrastructure
                       <i class="fa fa-angle-down"></i>
                     </button>
                   </h2>
@@ -1181,8 +1147,19 @@
                   aria-labelledby="headingTwo"
                   data-parent="#accordionExample"
                 >
-                  <div class="t-p">
-                    Well-structured, readable content is essential for capturing a visitor’s attention and enhancing page design. Unlike generic placeholder text, meaningful sample copy provides a realistic preview of how a layout will look with actual content. Many web design and publishing platforms include such text to demonstrate layouts, and over time, numerous variations have been developed — some intentionally for creativity, others by chance
+                 <div class="t-p">
+                    Web apps in 2025 demand reliability, elasticity, and speed. DreamzTech builds cloud-native web architectures that scale effortlessly and deploy globally—powered by platforms like AWS, Azure, and Google Cloud.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>Serverless Architecture: </strong>Reduce hosting overhead and improve scalability with AWS Lambda and Firebase Functions.</li>
+                        <li><strong>Microservices & Containerization:</strong>Modular architecture using Docker and Kubernetes for rapid deployment and flexibility.</li>
+                        <li><strong>CI/CD Automation :</strong> Continuous integration and delivery pipelines for seamless updates and rollbacks.</li>
+                      </ul >
+                    </div>
+                    <strong><em><u>Global Load Balancing:</u></em></strong>Ensure high availability and failover support for mission-critical web applications.
+Our solutions use serverless architecture, microservices, and containerization for high availability and rapid deployment.
                   </div>
                 </div>
               </div>
@@ -1197,7 +1174,7 @@
                       aria-expanded="false"
                       aria-controls="collapseThree"
                     >
-                      3. Internet of Things (IoT) Powered Mobile Applications
+                      3. Embedded Analytics
                       <i class="fa fa-angle-down"></i>
                     </button>
                   </h2>
@@ -1209,7 +1186,18 @@
                   data-parent="#accordionExample"
                 >
                   <div class="t-p">
-                    Engaging, well-formatted content is vital for keeping readers focused on a page’s design and message. Instead of using repetitive placeholder text, sample copy with natural word flow provides a more authentic preview of the final layout. Modern website builders and publishing tools often include this type of demonstration content, and over time, many creative and adapted versions have emerged to suit different design needs
+                    Data is the new currency—and DreamzTech ensures your web platform is equipped to extract maximum value from it. We integrate real-time dashboards and reporting tools so teams can visualize performance, spot trends, and make data-driven decisions.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>Custom Dashboards: </strong>Role-based KPIs, metrics, and trends accessible from within your portal.</li>
+                        <li><strong>Event & User Tracking:</strong>Monitor clicks, paths, session times, and conversions in real-time.</li>
+                        <li><strong>Predictive Reporting Modules :</strong> Identify future behaviors or bottlenecks before they occur.</li>
+                      </ul >
+                    </div>
+                    <strong><em><u>Integration with BI Tools:</u></em></strong>Seamless connections to Power BI, Looker, or Google Data Studio.
+We integrate real-time dashboards and reporting tools so teams can track KPIs, user behavior, and operational performance.
                   </div>
                 </div>
               </div>
@@ -1224,7 +1212,7 @@
                       aria-expanded="false"
                       aria-controls="collapseFour"
                     >
-                      4. Cloud-Native and Edge Computing Mobile Architecture
+                      4. IoT Integration
                       <i class="fa fa-angle-down"></i>
                     </button>
                   </h2>
@@ -1236,7 +1224,18 @@
                   data-parent="#accordionExample"
                 >
                   <div class="t-p">
-                    Readable and well-structured content is key to keeping visitors engaged with a page’s layout and design. Unlike generic placeholder phrases, realistic sample text offers a true representation of how content will appear once published. Many website builders and publishing tools include such demo content to help visualize designs, and over time, numerous creative variations have been developed for both functional and aesthetic purposes
+                    We build web applications that communicate seamlessly with connected devices—empowering industries like logistics, manufacturing, healthcare, and energy. Real-time visibility, automation, and alerts are just the beginning.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>Device Dashboards: </strong>Real-time tracking and visualization of sensor or asset data.</li>
+                        <li><strong>Smart Alerts & Notifications:</strong> Triggered alerts based on conditions, thresholds, or anomalies.</li>
+                        <li><strong>Remote Control Panels :</strong> Web interfaces to configure or control devices across locations.</li>
+                      </ul >
+                    </div>
+                    <strong><em><u>Data Logging & Reports: </u></em></strong>Historical usage, diagnostics, and trend analysis from connected endpoints.
+We connect your web applications with IoT devices for real-time data capture, visualization, and control.
                   </div>
                 </div>
               </div>
@@ -1247,23 +1246,34 @@
                       class="btn btn-link collapsed"
                       type="button"
                       data-toggle="collapse"
-                      data-target="#collapseFour"
+                      data-target="#collapseFive"
                       aria-expanded="false"
-                      aria-controls="collapseFour"
+                      aria-controls="collapseFive"
                     >
-                      5. AR/VR-Powered Immersive Mobile Interfaces
+                      5. Blockchain Integration
                       <i class="fa fa-angle-down"></i>
                     </button>
                   </h2>
                 </div>
                 <div
-                  id="collapseFour"
+                  id="collapseFive"
                   class="collapse"
                   aria-labelledby="headingFive"
                   data-parent="#accordionExample"
                 >
                   <div class="t-p">
-                    Well-crafted, readable text is essential for maintaining user focus and enhancing a page’s visual design. Instead of repetitive placeholder content, realistic sample copy provides an accurate view of how the final layout will appear. Today, many web design platforms and publishing tools include such demonstration text, and over time, a variety of creative adaptations have emerged to serve both functional and aesthetic purposes
+                    For web platforms that demand transparency, traceability, and security, blockchain technology offers a powerful advantage. DreamzTech embeds decentralized logic into business-critical workflows.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>Smart Contracts: </strong>Automate transactions, workflows, and access control without third-party dependency.</li>
+                        <li><strong>Immutable Audit Trails:</strong> Ensure compliance and traceability with permanent ledger entries.</li>
+                        <li><strong>Decentralized Identity (DID) :</strong> Enable self-managed, blockchain-secured authentication.</li>
+                      </ul >
+                    </div>
+                    <strong><em><u>Secure Data Exchange: </u></em></strong>Share sensitive information securely across distributed networks.
+Need smart contracts or secure data trails? We add decentralized logic and traceability to your web systems where needed.
                   </div>
                 </div>
               </div>
@@ -1274,23 +1284,36 @@
                       class="btn btn-link collapsed"
                       type="button"
                       data-toggle="collapse"
-                      data-target="#collapseFour"
+                      data-target="#collapseSix"
                       aria-expanded="false"
-                      aria-controls="collapseFour"
+                      aria-controls="collapseSix"
                     >
-                      6. Blockchain-Powered Mobile Security and Digital Identity Solutions
+                      6. Headless & Decoupled CMS
                       <i class="fa fa-angle-down"></i>
                     </button>
                   </h2>
                 </div>
                 <div
-                  id="collapseFour"
+                  id="collapseSix"
                   class="collapse"
                   aria-labelledby="headingSix"
                   data-parent="#accordionExample"
                 >
                   <div class="t-p">
-                    Readable, well-formatted content is vital for keeping users engaged while evaluating a page’s design. Unlike generic filler phrases, realistic sample text helps present a true preview of the final layout. Many modern website builders and publishing platforms use such demonstration content by default, and over the years, countless variations have been created — some intentionally for creativity, others by coincidence
+                    Today’s content needs to go beyond the web—apps, kiosks, voice assistants, and more. DreamzTech implements headless CMS frameworks for unmatched flexibility in publishing and performance.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>CMS Platforms (Strapi, Contentful): </strong>Customize content schemas and control access by role or region.</li>
+                        <li><strong>API-First Architecture:</strong> Deliver structured content to any frontend—React, Angular, mobile, or kiosk.</li>
+                        <li><strong>Omnichannel Publishing:</strong> Push updates across websites, apps, and channels simultaneously.</li>
+                        <li><strong>Performance Optimization:</strong> Improve speed and SEO with static site generators and CDN delivery.
+Separate content from code with headless CMS architecture, enabling better performance and omnichannel publishing.</li> 
+                      </ul >
+                    </div>
+                    <strong><em><u>Secure Data Exchange: </u></em></strong>Share sensitive information securely across distributed networks.
+Need smart contracts or secure data trails? We add decentralized logic and traceability to your web systems where needed.
                   </div>
                 </div>
               </div>
@@ -1301,50 +1324,34 @@
                       class="btn btn-link collapsed"
                       type="button"
                       data-toggle="collapse"
-                      data-target="#collapseFour"
+                      data-target="#collapseSeven"
                       aria-expanded="false"
-                      aria-controls="collapseFour"
+                      aria-controls="collapseSeven"
                     >
-                      7. Voice-First and Conversational User Interface Solutions
+                      7. Accessibility & Compliance
                       <i class="fa fa-angle-down"></i>
                     </button>
                   </h2>
                 </div>
                 <div
-                  id="collapseFour"
+                  id="collapseSeven"
                   class="collapse"
                   aria-labelledby="headingSeven"
                   data-parent="#accordionExample"
                 >
                   <div class="t-p">
-                    Clear, user-focused content is essential for showcasing the design and functionality of Voice-First and Conversational User Interfaces. Unlike generic placeholder text, realistic and well-structured copy helps demonstrate how voice commands and natural language interactions will appear in the final product. Many modern app development platforms and design tools now include such tailored demo content, evolving over time to reflect advances in voice technology and conversational AI
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="item-header" id="headingEight">
-                  <h2 class="mb-0">
-                    <button
-                      class="btn btn-link collapsed"
-                      type="button"
-                      data-toggle="collapse"
-                      data-target="#collapseFour"
-                      aria-expanded="false"
-                      aria-controls="collapseFour"
-                    >
-                      8. Next-Gen Cross-Platform Frameworks
-                      <i class="fa fa-angle-down"></i>
-                    </button>
-                  </h2>
-                </div>
-                <div
-                  id="collapseFour"
-                  class="collapse"
-                  aria-labelledby="headingEight"
-                  data-parent="#accordionExample"
-                >
-                  <div class="t-p">
-                    High-quality, well-structured content is essential for effectively presenting the features and capabilities of next-generation cross-platform app development frameworks. Unlike generic placeholder text, realistic and targeted copy helps demonstrate how these frameworks enable seamless performance, consistent design, and faster deployment across multiple platforms. Many modern development tools now include such purpose-built demo content, evolving alongside advancements in Flutter, React Native, Kotlin Multiplatform, and other cutting-edge technologies
+                    Building inclusive, legally compliant websites is a core part of our development approach. We design for all users and meet the most demanding global regulations.
+                    <br />
+                    <strong><em><u>Key Capabilities:</u></em></strong>
+                    <div>
+                      <ul>
+                        <li><strong>ADA & WCAG Compliance: </strong>Ensure accessibility for users with disabilities through proper ARIA roles and keyboard navigation.</li>
+                        <li><strong>GDPR/CCPA-Ready Design :</strong> Data privacy features like cookie banners, consent tracking, and secure storage.</li>
+                        <li><strong>Secure Coding Practices:</strong>  Protect against XSS, CSRF, and data breaches with industry-standard development.</li>
+                      </ul >
+                    </div>
+                    <strong><em><u>Audit-Ready Documentation: </u></em></strong>Maintain records of compliance and testing for enterprise review.
+We develop ADA-compliant, GDPR-ready platforms that meet global security and usability standards.
                   </div>
                 </div>
               </div>
@@ -1373,9 +1380,9 @@
               </div>
               <div class="col-12 col-md-12 col-lg-12 col-xl-6 p-0" data-aos="zoom-in">
                 <div class="ready_to_build_right_div_Mobile_App_Development">
-                  <h3>Ready to Create Your Custom Mobile Application?</h3>
+                  <h3>Ready to Build Your Custom Web Solution?</h3>
                   <p>
-                    Collaborate with Codes Atlas — your reliable custom mobile app development partner — to deliver innovative, high-performance applications for iOS, Android, and cross-platform environments.
+                    Partner with <strong>Codes Atlas</strong>—your trusted custom web development company—to build powerful, future-ready websites and applications tailored to your business. 
                   </p>
                   <!-- 🔻 SEO-Friendly CTA Button -->
                   <a
@@ -1418,14 +1425,14 @@
                         <h1
                           class="description_and_image_section_title_MobileAppDevelopment"
                         >
-                        Next-Generation SaaS Payment Scheduling and Automation Platform
+                        Revolutionizing Healthcare with a Comprehensive Digital Management Platform
                         </h1>
 
                         <!-- 🔸 Description with keyword-rich, structured text -->
                         <p
                           class="description_and_image_section_description_1_MobileAppDevelopment"
                         >
-                        Optimize your logistics operations with a powerful, cloud-based SaaS platform designed for real-time vehicle tracking, intelligent load assignment, and effortless integrations. Engineered for the future of transportation, this solution enhances efficiency, lowers operational costs, and drives growth throughout the supply chain.
+                        <strong>Codes Atlas</strong> partnered with a leading US healthcare provider to build a secure, scalable digital platform. The solution enhanced efficiency, patient engagement, and data accuracy.
                         </p>
                         <!-- 🔻 SEO-Friendly CTA Button -->
                         <a
@@ -1483,7 +1490,7 @@
                         <h1
                           class="description_and_image_section_title_MobileAppDevelopment"
                         >
-                        Transforming Healthcare with an All-in-One Digital Management Platform
+                        Building a Real Estate Data Platform for the U.S. Market
                         </h1>
 
                         <!-- 🔸 Description with keyword-rich, structured text -->
@@ -1496,7 +1503,7 @@
                           integrations. Built for the future of transportation,
                           this solution boosts efficiency, reduces operational
                           costs, and accelerates growth across the supply chain. -->
-                          <strong> Codes Atlas </strong> collaborated with a top US healthcare provider to develop a secure, scalable digital platform that improved operational efficiency, boosted patient engagement, and ensured greater data accuracy
+                          Unlock nationwide property intelligence in seconds—our real estate data platform brings public records, valuation tools, and actionable insights together in one seamless, powerful solution.
                         </p>
                         <!-- 🔻 SEO-Friendly CTA Button -->
                         <a
@@ -1626,25 +1633,19 @@
             </div>
           </div> -->
           <div class="container">
-            <div class="row">
+            <!-- <div class="row">
+
               <div class="col-12 col-md-12 col-lg-6 col-xl-6" data-aos="zoom-in">
                 <p
                   class="description_and_image_section_tagline_MobileAppDevelopment"
                 >
                 Technologies and Tools We Leverage
                 </p>
-
-                <!-- 🔹 Main Heading with ID for accessibility -->
                 <h1
                   style="font-weight: normal"
                   class="description_and_image_section_title_MobileAppDevelopment"
                 >
                 We build mobile applications with Flutter and React Native, delivering modern, high-performance, and scalable solutions tailored to your needs.
-                  <!-- Our mobile applications are developed using Flutter and React
-                  Native, ensuring a modern, high-performance, and scalable
-                  solution. We rely on Flutter and React Native to deliver
-                  cutting-edge mobile apps that are fast, reliable, and built to
-                  scale with your business. -->
                 </h1>
               </div>
               <div class="col-12 col-md-12 col-lg-6 col-xl-6" data-aos="zoom-in">
@@ -1685,13 +1686,269 @@
                   </div>
                 </div>
               </div>
-            <!-- </div> -->
+            </div> -->
+            <div class="row">
+              <div class="col-12">
+                <div>
+                  <p
+                  class="description_and_image_section_tagline_MobileAppDevelopment"
+                >
+                Technologies and Tools We Leverage
+                </p>
+                <h1
+                  style="font-weight: normal"
+                  class="description_and_image_section_title_MobileAppDevelopment"
+                >
+                We build mobile applications with Flutter and React Native, delivering modern, high-performance, and scalable solutions tailored to your needs.
+                </h1>
+                </div>
+              </div>
+            </div>
+            <!-- <div class="row justify-content-center">
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/DotNet.webp"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/php.webp"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/Wordpress.webp"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/java.webp"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/React.webp"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/NextJs.png"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/NodeJs.jpg"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/AngularJsLogo.png"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 d-flex justify-content-center align-items-center">
+                <img
+                      src="image/features/Html.webp"
+                      data-aos="zoom-in"
+                      alt="Progressive Web Application Image"
+                      loading="lazy"
+                      decoding="async"
+                      title="Progressive Web Application Image"
+                    />
+              </div>
+            </div> -->
+            <!-- SECTION: Tech Logos -->
+            <style>
+              /* Clean, consistent look */
+.tech-stack {
+  /* চাইলে ব্যাকগ্রাউন্ড বদলাও */
+  /* background: #f8fafc; */
+  padding: 24px 0;
+}
 
+.logo-card {
+  height: 120px;                 /* সব কার্ড এক উচ্চতা */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
 
-            <!-- <div class="row"> -->
-              
-            <!-- </div> -->
-          </div>
+.logo {
+  max-height: clamp(44px, 6vw, 68px);  /* responsive size */
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(55%);
+  opacity: .9;
+  transition: filter .2s ease, opacity .2s ease;
+}
+
+.logo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+.logo-card:hover .logo {
+  filter: none;
+  opacity: 1;
+}
+
+/* ছোট স্ক্রিনে একটু বেশি উঁচু কার্ড ভালো দেখায় */
+@media (max-width: 575.98px) {
+  .logo-card { height: 130px; }
+}
+
+            </style>
+<section class="tech-stack d-flex align-items-center"> <!-- min-vh-100 -->
+  <div class="container">
+    <!-- <h2 class="text-center fw-semibold mb-4">Technologies we work with</h2> -->
+
+    <div class="row justify-content-center g-3 g-sm-4 row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6">
+      <div class="col">
+        <a href="https://codesatlas.com/dotnet">
+<figure class="logo-card">
+          <img class="logo"
+               src="image/features/DotNet.webp"
+               alt=".NET"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/php">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/php.webp"
+               alt="PHP"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/wordpress_service">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/Wordpress.webp"
+               alt="WordPress"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/java">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/java.webp"
+               alt="Java"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/react">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/React.webp"
+               alt="React"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/nextjs_service">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/NextJs.png"
+               alt="Next.js"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/nodejs_service">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/NodeJs.jpg"
+               alt="Node.js"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/anjularjs_service">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/AngularJsLogo.png"
+               alt="Angular"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+
+      <div class="col">
+        <a href="https://codesatlas.com/html_service">
+          <figure class="logo-card">
+          <img class="logo"
+               src="image/features/Html.webp"
+               alt="HTML5"
+               loading="lazy" decoding="async" />
+        </figure>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
         </div>
       </section>
     </main>
