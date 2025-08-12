@@ -1202,7 +1202,8 @@ img.flexcardimgItem {
 .sub_slider_background_image_div_portfolio_page {
   overflow: hidden;
   /*background: linear-gradient(rgb(1 95 201 / 22%), rgba(0, 0, 0, 0.2)), url(../image/NewImagehttps://codesatlas.com/abouthttps://codesatlas.com/about.webp);*/
-  background-image: url("../image/Portfolio/PortfolioBannerImage.PNG");
+  /* background-image: url("../image/Portfolio/PortfolioBannerImage.PNG"); */
+  background-image: url("../image/Banner_Portfolio_Page.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
